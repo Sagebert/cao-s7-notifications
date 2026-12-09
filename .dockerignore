@@ -1,0 +1,12 @@
+# Solo archivos utilizados para construir y ejecutar esta imagen.
+**
+!package.json
+!package-lock.json
+!src/
+!src/**
+!scripts/
+!scripts/service.ts
+!contracts/
+!contracts/openapi.yaml
+**/.env
+**/.env.*
